@@ -98,16 +98,12 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: Fluid
 
-deploy:
-  type: git
-  repo: git@github.com:laptpp/laptpp.github.io.git
-  branch: main
 
 theme_config:
   navbar:
     blog_title: "laptpp 的个人博客"
   index:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/人生格言.png
     slogan:
       enable: true
       text: "好好学习，天天向上"
@@ -167,3 +163,4 @@ theme_config:
     button_hover_bg_color_dark: "#3c5367"
   favicon: /img/starry-favicon.jpg
   apple_touch_icon: /img/starry-favicon.jpg
+
