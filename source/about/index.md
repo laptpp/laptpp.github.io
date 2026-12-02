@@ -14,7 +14,7 @@ layout: about
 
 ## 联系我
 
-- GitHub：[laptpp](https://github.com/laptpp)
+- QQ：<2716161089>
 - 邮箱：<linziyang20051@outlook.com>
 
 感谢你的来访，希望这里的记录能对你有所帮助！
