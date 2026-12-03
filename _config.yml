@@ -110,21 +110,26 @@ theme_config:
       enable: true
       text: "好好学习，天天向上"
   post:
-    banner_img: /img/blog-banner.jpg
+    banner_img: /img/test.jpg
   archive:
-    banner_img: /img/blog-banner.jpg
+    banner_img: /img/test.jpg
   category:
-    banner_img: /img/blog-banner.jpg
+    banner_img: /img/test.jpg
   tag:
-    banner_img: /img/blog-banner.jpg
+    banner_img: /img/test.jpg
   about:
-    banner_img: /img/blog-banner.jpg
+    banner_img: /img/post.jpg
+    avatar: /img/avatar.jpg
+    name: "laptpp"
+    intro: "好好学习，天天向上"
+    # 关闭主题默认的 GitHub / 豆瓣 / 微信 图标（数组是拼接合并的，写 [] 无效，必须显式 false）
+    icons: false
   page:
-    banner_img: /img/blog-banner.jpg
+    banner_img: /img/test.jpg
   page404:
-    banner_img: /img/blog-banner.jpg
+    banner_img: /img/test.jpg
   links:
-    banner_img: /img/blog-banner.jpg
+    banner_img: /img/test.jpg
   dark_mode:
     enable: true
     default: light
