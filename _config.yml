@@ -5,11 +5,13 @@
 # Site
 title: laptpp 的个人博客
 subtitle: ''
-description: ''
-keywords:
+description: 记录课程学习笔记、编程练习与大学生活点滴的个人博客。
+keywords: [个人博客, 学习笔记, C语言, 前端, 大学生活]
 author: laptpp
 language: zh-CN
-timezone: ''
+# 固定为北京时间：否则 GitHub Actions（UTC）构建后，文章时间会差 8 小时，
+# 凌晨发布的文章还会连 permalink 里的日期一起错位
+timezone: Asia/Shanghai
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -103,26 +105,26 @@ theme_config:
   navbar:
     blog_title: "laptpp 的个人博客"
   index:
-    banner_img: /img/人生格言.png
+    banner_img: /img/人生格言.jpg
     slogan:
       enable: true
       text: "好好学习，天天向上"
   post:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/blog-banner.jpg
   archive:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/blog-banner.jpg
   category:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/blog-banner.jpg
   tag:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/blog-banner.jpg
   about:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/blog-banner.jpg
   page:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/blog-banner.jpg
   page404:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/blog-banner.jpg
   links:
-    banner_img: /img/blog-banner.png
+    banner_img: /img/blog-banner.jpg
   dark_mode:
     enable: true
     default: light
