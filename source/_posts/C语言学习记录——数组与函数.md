@@ -7,6 +7,7 @@ categories:
 tags:
   - C语言
   - 学习
+comments: true
 ---
 
 # C语言学习记录——数组与函数
