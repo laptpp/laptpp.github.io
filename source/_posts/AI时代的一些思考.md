@@ -3,7 +3,7 @@ title:  AI 时代的一些思考
 date: 2026-12-08 10:28:27
 categories:
   - 日常
-  - 感想
+  - 评论
   
 tags:
   - 学习
